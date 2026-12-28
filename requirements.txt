@@ -1,0 +1,4 @@
+opencv-python
+numpy
+pygame-ce
+python ascii_video.py
